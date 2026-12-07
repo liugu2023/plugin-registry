@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T03:13:41Z",
+  "updatedAt": "2026-12-07T16:53:19Z",
   "plugins": [
     {
       "id": "community.theme.yuna",
@@ -1372,6 +1372,42 @@
           "size": 77212,
           "publishedAt": "2026-12-06T11:57:53Z",
           "changelog": "首个正式版本：房间实时播放进度与双语歌词、全屏播放器、多音源搜歌与点歌队列、歌单管理与电台模式；支持 ClockSync 校时同步听歌、OIDC 设备码登录、安全存储凭据，以及桌面侧栏/移动浮条/首页卡片等宿主集成。"
+        }
+      ]
+    },
+    {
+      "id": "hss.shell.neobrutalism",
+      "name": "新粗野主义界面",
+      "summary": "可自由编排的多色高饱和新粗野主义独立壳层（Shell）：内置三套空间排布骨架、四套粗野流派、四套多色波普撞色印版与全域机械震动触感引擎。",
+      "author": "heshuoshuo0512",
+      "trust": "verified",
+      "homepage": "https://github.com/heshuoshuo0512/hss-orahako-plugins/tree/main/plugins/shell-neobrutalism",
+      "categories": [
+        "appearance"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0",
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "navigation",
+            "i18n",
+            "storage",
+            "assets"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/hss.shell.neobrutalism/1.0.0.zip",
+          "sha256": "e8c2f39d96246bae1d57c185ed194865c74238e9cb0f89e8de5d1d11cdee089c",
+          "size": 109561,
+          "publishedAt": "2026-12-07T16:53:19Z",
+          "changelog": "首个正式版本：面向移动端与桌面端的多色高饱和新粗野主义独立壳层（Shell）。内置三套物理空间排布骨架（海报底键/画报顶栏/悬浮街机）、四套粗野流派风格（硬核直角/街头拼贴/波普圆角/紧凑档案）、四套多色波普撞色印版（含 8 色课表贴纸）、内置 SIL OFL 几何重黑/窄体字库，以及适配 native.haptics@1 与定制 ROM 直驱回退的全域机械触感震动引擎。"
         }
       ]
     }

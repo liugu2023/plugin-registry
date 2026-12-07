@@ -1474,7 +1474,7 @@
       "trust": "verified",
       "homepage": "https://github.com/kindness314/HYS_kindness/tree/release/campus-1.0.0/plugins/campus-sleep",
       "categories": [
-        "toybox"
+        "redshitone"
       ],
       "versions": [
         {
@@ -1578,6 +1578,72 @@
         "kindness.campus-shell",
         "kindness.campus-sleep"
       ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "appearance",
+      "labels": {
+        "zh": "外观",
+        "en": "Appearance"
+      },
+      "icon": "palette"
+    },
+    {
+      "id": "campus",
+      "labels": {
+        "zh": "校园生活",
+        "en": "Campus Life"
+      },
+      "icon": "compass"
+    },
+    {
+      "id": "toybox",
+      "labels": {
+        "zh": "玩具箱",
+        "en": "Toybox"
+      },
+      "icon": "sparkles"
+    },
+    {
+      "id": "redshitone",
+      "labels": {
+        "zh": "赤石科技",
+        "en": "Redshitone Tech"
+      },
+      "icon": "zap"
+    },
+    {
+      "id": "academic",
+      "labels": {
+        "zh": "教务",
+        "en": "Academic"
+      },
+      "icon": "graduation-cap"
+    },
+    {
+      "id": "general",
+      "labels": {
+        "zh": "功能",
+        "en": "Features"
+      },
+      "icon": "puzzle"
+    },
+    {
+      "id": "provider",
+      "labels": {
+        "zh": "提供商",
+        "en": "Providers"
+      },
+      "icon": "plug"
+    },
+    {
+      "id": "system",
+      "labels": {
+        "zh": "系统",
+        "en": "System"
+      },
+      "icon": "cpu"
     }
   ]
 }

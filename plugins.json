@@ -1,7 +1,70 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T16:53:19Z",
+  "updatedAt": "2026-12-07T16:59:30Z",
   "plugins": [
+    {
+      "id": "community.theme.arknights",
+      "name": "明日方舟 × 新粗野主义",
+      "summary": "罗德岛终端视觉体系：石墨画布、2px 墨边、零圆角、硬偏移阴影、工程网格与青色信号。",
+      "author": "heshuoshuo0512",
+      "trust": "verified",
+      "homepage": "https://github.com/heshuoshuo0512/hss-orahako-plugins/tree/main/plugins/theme-arknights",
+      "categories": [
+        "theme"
+      ],
+      "versions": [
+        {
+          "version": "1.0.2",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0",
+          "inject": [
+            "ui"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.theme.arknights/1.0.2.zip",
+          "sha256": "6104902434c78eeb1e278deed78007913c60d90887230ac3ba4b43da8e6bd24f",
+          "size": 8962,
+          "publishedAt": "2026-12-01T06:30:33Z"
+        },
+        {
+          "version": "1.0.1",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0",
+          "inject": [
+            "ui"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.theme.arknights/1.0.1.zip",
+          "sha256": "a5f7ae2d6108d0de4518f6f497d3f02540ad87d76d0a847324647fde951ae5d9",
+          "size": 8939,
+          "publishedAt": "2026-11-25T14:13:24Z",
+          "changelog": "修复中文界面移动导航样式及无效头部选择器。"
+        },
+        {
+          "version": "1.0.0",
+          "apiVersion": 1,
+          "minAppVersion": "0.16.0",
+          "inject": [
+            "ui"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.theme.arknights/1.0.0.zip",
+          "sha256": "db19e41dd248e60bd542d2290c8ba44921fa45ae89f938c9745071a3c00cad84",
+          "size": 8790,
+          "publishedAt": "2026-11-24T02:35:00Z",
+          "changelog": "API v1 初始版本。"
+        }
+      ]
+    },
     {
       "id": "community.theme.yuna",
       "name": "YUNA 四皮肤主题",
@@ -96,69 +159,6 @@
           "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.theme.yuna/1.0.0.zip",
           "sha256": "1283f34a0927fb37cc2a9735942f75ba0071c89cd0cc52204e5ca358fa45f3cf",
           "size": 88910,
-          "publishedAt": "2026-11-24T02:35:00Z",
-          "changelog": "API v1 初始版本。"
-        }
-      ]
-    },
-    {
-      "id": "community.theme.arknights",
-      "name": "明日方舟 × 新粗野主义",
-      "summary": "罗德岛终端视觉体系：石墨画布、2px 墨边、零圆角、硬偏移阴影、工程网格与青色信号。",
-      "author": "heshuoshuo0512",
-      "trust": "verified",
-      "homepage": "https://github.com/heshuoshuo0512/hss-orahako-plugins/tree/main/plugins/theme-arknights",
-      "categories": [
-        "theme"
-      ],
-      "versions": [
-        {
-          "version": "1.0.2",
-          "apiVersion": 1,
-          "minAppVersion": "0.15.0",
-          "inject": [
-            "ui"
-          ],
-          "platforms": [
-            "web",
-            "android"
-          ],
-          "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.theme.arknights/1.0.2.zip",
-          "sha256": "6104902434c78eeb1e278deed78007913c60d90887230ac3ba4b43da8e6bd24f",
-          "size": 8962,
-          "publishedAt": "2026-12-01T06:30:33Z"
-        },
-        {
-          "version": "1.0.1",
-          "apiVersion": 1,
-          "minAppVersion": "0.15.0",
-          "inject": [
-            "ui"
-          ],
-          "platforms": [
-            "web",
-            "android"
-          ],
-          "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.theme.arknights/1.0.1.zip",
-          "sha256": "a5f7ae2d6108d0de4518f6f497d3f02540ad87d76d0a847324647fde951ae5d9",
-          "size": 8939,
-          "publishedAt": "2026-11-25T14:13:24Z",
-          "changelog": "修复中文界面移动导航样式及无效头部选择器。"
-        },
-        {
-          "version": "1.0.0",
-          "apiVersion": 1,
-          "minAppVersion": "0.16.0",
-          "inject": [
-            "ui"
-          ],
-          "platforms": [
-            "web",
-            "android"
-          ],
-          "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.theme.arknights/1.0.0.zip",
-          "sha256": "db19e41dd248e60bd542d2290c8ba44921fa45ae89f938c9745071a3c00cad84",
-          "size": 8790,
           "publishedAt": "2026-11-24T02:35:00Z",
           "changelog": "API v1 初始版本。"
         }
@@ -1190,6 +1190,31 @@
       ],
       "versions": [
         {
+          "version": "1.0.6",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0-canary.8",
+          "hosts": [
+            "ehall.ysu.edu.cn"
+          ],
+          "inject": [
+            "ui",
+            "router",
+            "i18n",
+            "provider",
+            "session",
+            "query"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.ecard/1.0.6.zip",
+          "sha256": "f6e3ec4b7db482b122ee78ed60597b06f5a0f439b0d1a31801ddc04a4720c235",
+          "size": 63043,
+          "publishedAt": "2026-12-07T16:59:26Z",
+          "changelog": "采用教务 SDK 的活跃会话查询与 CAS 助手，保留票据和缓存保护。"
+        },
+        {
           "version": "1.0.5",
           "apiVersion": 1,
           "minAppVersion": "0.15.0-canary.8",
@@ -1278,6 +1303,32 @@
         "campus"
       ],
       "versions": [
+        {
+          "version": "1.0.5",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0-canary.8",
+          "hosts": [
+            "epay.ysu.edu.cn"
+          ],
+          "inject": [
+            "ui",
+            "slots",
+            "i18n",
+            "storage",
+            "provider",
+            "session",
+            "query"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.epay/1.0.5.zip",
+          "sha256": "e294add7585b222b42ee410df7cc2c3b8d439882bc98dd0f9b08cac545b5f900",
+          "size": 29635,
+          "publishedAt": "2026-12-07T16:59:30Z",
+          "changelog": "采用教务 SDK 的活跃会话查询与 CAS 助手，保留票据和缓存保护。"
+        },
         {
           "version": "1.0.4",
           "apiVersion": 1,
@@ -1376,6 +1427,78 @@
       ]
     },
     {
+      "id": "kindness.campus-shell",
+      "name": "今日校园界面",
+      "summary": "五栏校园界面，接入酸橙盒课表、日程通知和现代文学好句。",
+      "author": "kindness314",
+      "trust": "verified",
+      "homepage": "https://github.com/kindness314/HYS_kindness/tree/release/campus-1.0.0/plugins/campus-shell",
+      "categories": [
+        "shell"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0-canary.8",
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "navigation",
+            "i18n",
+            "storage",
+            "assets",
+            "settings"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "formFactors": [
+            "mobile"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.campus-shell/1.0.0.zip",
+          "sha256": "c117b03e8b62dd061842bfbeafd90bf9a3b1820b64dd4eb221c38b58317e91a6",
+          "size": 2259746,
+          "publishedAt": "2026-12-07T06:22:02Z",
+          "changelog": "首个正式版，提供手机端校园五栏界面、教务课表、宿主服务入口和离线选句。"
+        }
+      ]
+    },
+    {
+      "id": "kindness.campus-sleep",
+      "name": "今日校园sleep",
+      "summary": "每次打开页面前，随机展示 10–90 秒的加载界面。",
+      "author": "kindness314",
+      "trust": "verified",
+      "homepage": "https://github.com/kindness314/HYS_kindness/tree/release/campus-1.0.0/plugins/campus-sleep",
+      "categories": [
+        "toybox"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0-canary.8",
+          "inject": [
+            "slots",
+            "router",
+            "navigation"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/kindness.campus-sleep/1.0.0.zip",
+          "sha256": "3b97b1c3ef81eeee243f9123f4ec160dd99bac6dbf8f6393156a63dc5b3a5300",
+          "size": 17572,
+          "publishedAt": "2026-12-07T06:22:07Z",
+          "changelog": "首个正式版，页面打开前随机等待 10–90 秒，支持跳过和直接返回上一页。"
+        }
+      ]
+    },
+    {
       "id": "hss.shell.neobrutalism",
       "name": "新粗野主义界面",
       "summary": "可自由编排的多色高饱和新粗野主义独立壳层（Shell）：内置三套空间排布骨架、四套粗野流派、四套多色波普撞色印版与全域机械震动触感引擎。",
@@ -1445,6 +1568,15 @@
         "orahako.exams",
         "orahako.student-info",
         "orahako.skbird"
+      ]
+    },
+    {
+      "id": "ysu.kindness-campus",
+      "name": "今日校园界面 + Sleep",
+      "schoolId": "ysu",
+      "pluginIds": [
+        "kindness.campus-shell",
+        "kindness.campus-sleep"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T16:59:30Z",
+  "updatedAt": "2026-12-08T05:03:34Z",
   "plugins": [
     {
       "id": "community.theme.arknights",
@@ -1531,6 +1531,45 @@
           "size": 109561,
           "publishedAt": "2026-12-07T16:53:19Z",
           "changelog": "首个正式版本：面向移动端与桌面端的多色高饱和新粗野主义独立壳层（Shell）。内置三套物理空间排布骨架（海报底键/画报顶栏/悬浮街机）、四套粗野流派风格（硬核直角/街头拼贴/波普圆角/紧凑档案）、四套多色波普撞色印版（含 8 色课表贴纸）、内置 SIL OFL 几何重黑/窄体字库，以及适配 native.haptics@1 与定制 ROM 直驱回退的全域机械触感震动引擎。"
+        }
+      ]
+    },
+    {
+      "id": "community.shell.miuix",
+      "name": "HyperOS (MIUIX)",
+      "summary": "主题与外壳一体的 MIUIX 插件：提供 HyperOS (MIUIX) 外壳与多预设独立主题，支持在默认外壳与 HyperOS 外壳中应用主题色、壁纸莫奈取色、材质、导航与动效。",
+      "author": "Benincasamatch",
+      "trust": "verified",
+      "homepage": "https://github.com/Benincasamatch/orahako-theme-miuix",
+      "categories": [
+        "appearance"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0",
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "navigation",
+            "i18n",
+            "storage"
+          ],
+          "platforms": [
+            "web",
+            "android"
+          ],
+          "formFactors": [
+            "desktop",
+            "mobile"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/community.shell.miuix/1.0.0.zip",
+          "sha256": "03790f080fcf6f0d5fe1d6b50f0c2863ab11e7d365ab4bffa7620baf1dfec8c8",
+          "size": 103708,
+          "publishedAt": "2026-12-08T05:03:34Z",
+          "changelog": "首次收录 HyperOS (MIUIX) 主题与外壳一体化插件（community.shell.miuix@1.0.0）：同时注册澎湃蓝等 7 套独立预设主题与自定义主题，并提供支持主题联动（supportsThemes）、壁纸上传与莫奈取色、纯色/半透明/毛玻璃卡片材质、悬浮胶囊/经典底栏导航、可缩放桌面侧栏、大标题顶栏、连续曲率圆角与 Folme 弹簧动效的完整 HyperOS 外壳及统一设置页。"
         }
       ]
     }

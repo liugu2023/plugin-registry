@@ -15,28 +15,27 @@
       "apiVersion": 1,
       "minAppVersion": "0.15.0",
       "hosts": [
-        "ehall.ysu.edu.cn",
-        "cer.ysu.edu.cn"
+        "ehall.ysu.edu.cn"
       ],
       "inject": [
-        "http",
         "storage",
         "i18n",
         "ui",
         "slots",
         "router",
-        "session"
+        "session",
+        "provider"
       ],
       "platforms": [
         "web",
         "android"
       ],
       "zipUrl": "https://orahako-cdn.uwen.me/plugins/ysu.bus/1.0.0.zip",
-      "sha256": "5f929d9b86d75f0e4b8b7cf15d3de183d1bf23de9724bb2a7d8ba0adf2ee3459",
-      "size": 11820,
-      "publishedAt": "2026-12-09T12:27:19Z",
+      "sha256": "b590292739e9bc123a6283d71957b0183038f97975aea8333fcd2c173868b68e",
+      "size": 27736,
+      "publishedAt": "2026-12-09T12:58:02Z",
       "changelog": "首个正式版：直连燕山大学办事大厅实时同步东西校区班车时刻表，支持站点切换、预计到站倒计时、20:30 后艺术与设计学院截断提示及首页总览卡片。",
-      "sourceRef": "3c6a607a04c22a3960f384bc63c55fa812d57312"
+      "sourceRef": "ac3cb6785751338167dd5d5fc8fce4f39488e724"
     }
   ]
 }

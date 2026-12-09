@@ -16,11 +16,9 @@
       "apiVersion": 1,
       "minAppVersion": "0.15.0",
       "hosts": [
-        "epay.ysu.edu.cn",
-        "cer.ysu.edu.cn"
+        "epay.ysu.edu.cn"
       ],
       "inject": [
-        "http",
         "storage",
         "i18n",
         "ui",
@@ -34,11 +32,11 @@
         "android"
       ],
       "zipUrl": "https://orahako-cdn.uwen.me/plugins/ysu.tuition-payback/1.0.0.zip",
-      "sha256": "3b05ef41d8f1e52454425289252d4ce3b2471469f5a9956ea6b19f6615a085ce",
-      "size": 14045,
-      "publishedAt": "2026-12-09T12:27:19Z",
+      "sha256": "744140543c4befc4776749566e44d7f0e22efffc69729cc62a614ceedf227e26",
+      "size": 29814,
+      "publishedAt": "2026-12-09T12:58:02Z",
       "changelog": "首个正式版：自动联动燕大缴费平台实缴学费与教务课表，支持上课每秒实时回本计数、今日课表一键翘课记账、各科身价榜及首页总览卡片。",
-      "sourceRef": "36f02b82d26c729922b332f87a68a3c506d655b8"
+      "sourceRef": "86a432a50cab14a4e426d1c55185560f08a1e231"
     }
   ]
 }

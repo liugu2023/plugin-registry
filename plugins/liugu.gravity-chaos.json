@@ -26,11 +26,11 @@
         "android"
       ],
       "zipUrl": "https://orahako-cdn.uwen.me/plugins/liugu.gravity-chaos/1.0.0.zip",
-      "sha256": "4550af39dc155b8bd28a2b843c52c96df66e02c82d08c074f9ebbebdd04072cc",
-      "size": 8726,
-      "publishedAt": "2026-12-09T14:56:24Z",
+      "sha256": "a49bf1644228036929c76831260500f59dbb9d011043b7a329f1a51fd607a854",
+      "size": 9001,
+      "publishedAt": "2026-12-09T15:07:49Z",
       "changelog": "首个正式版：摇一摇手机或一键触发，让页面卡片受 2D 重力砸落碰撞堆叠；支持倾斜手机改变重力方向、手指拖拽抛投卡片、月球/地球/早八木星三档重力与三档弹力，点「扶我起来」一键弹性复原。",
-      "sourceRef": "7fe4893ca96cfb34f3bb4cbc1f7ac06f0e3bb899"
+      "sourceRef": "cfd5af3ce3cee6fcb4e6c18c20ebecdc27e3e553"
     }
   ]
 }

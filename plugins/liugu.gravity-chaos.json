@@ -11,6 +11,28 @@
   "trust": "verified",
   "versions": [
     {
+      "version": "1.1.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.15.0",
+      "inject": [
+        "slots",
+        "router",
+        "storage",
+        "i18n",
+        "ui"
+      ],
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "zipUrl": "https://orahako-cdn.uwen.me/plugins/liugu.gravity-chaos/1.1.0.zip",
+      "sha256": "da4629c93cd9e5b0a99343840d92999fb548647f932c772a2f468115af4940a1",
+      "size": 10326,
+      "publishedAt": "2026-12-09T15:50:08Z",
+      "changelog": "1.1.0：新增与 liugu.eula-hell 的联动彩蛋（协议弹窗打开时摇一摇或点闪电按钮，可将当前可见协议正文随机切成最多 36 段词块并抖落满屏砸落堆叠、支持拖拽抛投和弹性复原），同时优化移动端底部控制条与物理地面避让底栏。",
+      "sourceRef": "a88ae5b17f09c64d6fa6276e69fcd120e340c327"
+    },
+    {
       "version": "1.0.0",
       "apiVersion": 1,
       "minAppVersion": "0.15.0",
